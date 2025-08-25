@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Prabhu Kailash Polytechnic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        
+    /* General Styles */
+    .gallery-section {
+        padding: 60px 0;
+        background-color: #f9f9f9;
+    }
+
+    .gallery-section h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2.5rem;
+        color: #333;
+    }
+
+    .gallery-item {
+        position: relative;
+        overflow: hidden;
+        margin-bottom: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 200px; /* Fixed height for all images */
+        object-fit: cover; /* Ensures the image covers the area without distortion */
+        display: block;
+        border-radius: 10px;
+    }
+
+    .gallery-item .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        border-radius: 10px;
+    }
+
+    .gallery-item .overlay i {
+        color: #fff;
+        font-size: 2rem;
+    }
+
+    .gallery-item:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    .gallery-item:hover .overlay {
+        opacity: 1;
+    }
+
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="index.html">
+            <img src="collegeLogo.svg" alt="College Logo" width="50"> Prabhu Kailash Polytechnic
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item active"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="row">
+                <!-- Gallery Item 1 -->
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="Sports.jpg" alt="Sports ">
+                        <div class="overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="1st.jpg" alt="Gallery Image 2">
+                        <div class="overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="2nd.jpg" alt="Gallery Image 3">
+                        <div class="overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="3rd.jpg" alt="Gallery Image 4">
+                        <div class="overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="4th.jpg" alt="Gallery Image 5">
+                        <div class="overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="col-md-4">
+                    <div class="gallery-item">
+                        <img src="5th.jpg" alt="Gallery Image 6">
+                        <div class="overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 footer-about">
+                        <div class="footer-logo mb-4">
+                            <img src="collegeLogo.svg" alt="College Logo" class="img-fluid" style="height: 80px;">
+                            <h3>Prabhu Kailash Polytechnic</h3>
+                        </div>
+                        <p class="mb-4">Committed to providing quality technical education and fostering innovation among students to meet global challenges.</p>
+                        <div class="social-links">
+                            <a href="#" class="facebook" title="Follow us on Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="twitter" title="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="linkedin" title="Connect on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="youtube" title="Watch on YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="instagram" title="Follow on Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+    
+                    <div class="col-lg-2 col-md-6 footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                            <li><a href="admissions.html"><i class="fas fa-chevron-right"></i> Admissions</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+    
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Important Links</h4>
+                        <ul>
+                            <li><a href="https://sbte.bihar.gov.in/" target="_blank"><i class="fas fa-chevron-right"></i> SBTE, Bihar <img src="sbte.png" > </a></li>
+                            <li><a href="https://www.aicte-india.org/" target="_blank"><i class="fas fa-chevron-right"></i> AICTE <img src="aicte.jpeg" ></a></li>
+                            <li><a href="https://nptel.ac.in/" target="_blank"><i class="fas fa-chevron-right"></i> NPTEL <img src="nptel.png" ></a></li>
+                            <li><a href="https://swayam.gov.in/" target="_blank"><i class="fas fa-chevron-right"></i> SWAYAM <img src="swaym.png" ></a></li>
+                            <li><a href="https://sbte.bihar.gov.in/sbteweb/assesets/component/pages/OfficialLetter/officialLetter.html"><i class="fas fa-chevron-right"></i> Notices</a></li>
+                            <li><a href="https://sbte.bihar.gov.in/sbteweb/assesets/component/pages/Syllabus/SbteSyllabus.html"><i class="fas fa-chevron-right"></i> Syllabus</a></li>
+                        </ul>
+                    </div>
+    
+                    <div class="col-lg-3 col-md-6 footer-contact">
+                        <h4>Contact Us</h4>
+                        <div class="contact-info">
+                            <p>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Santhua More, Aurangabad (Bihar) - 824101</span>
+                            </p>
+                            <p>
+                                <i class="fas fa-phone"></i>
+                                <span>+91-6204571457, 9939338995</span>
+                            </p>
+                            <p>
+                                <i class="fas fa-envelope"></i>
+                                <span>prabhukailashpolytechnic@gmail.com</span>
+                            </p>
+                            <p>
+                                <i class="fas fa-envelope"></i>
+                                <span>pkpexamdepartment@gmail.com</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6 copyright">
+                            &copy; Copyright <span id="copyright"></span> <strong>Prabhu Kailash Polytechnic</strong>.
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        // Automatically update the copyright year
+        document.getElementById("copyright").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

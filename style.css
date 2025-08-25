@@ -1,0 +1,1288 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #2980b9;
+}
+
+/* Navigation Bar */
+.navbar {
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: #fff;
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #f1c40f;
+}
+
+/* Hero Section - Modern Design */
+.hero-section {
+    background: url('bg.jpg') no-repeat center center/cover;
+    color: #fff;
+    padding: 200px 0; /* Increased padding for more space */
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3)); /* Gradient overlay */
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 4.5rem; /* Larger font size */
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    animation: slideInLeft 1.5s ease-in-out; /* Animation for text */
+    color: #FFFFFF; /* Bright yellow color for the welcome message */
+}
+
+.hero-section p {
+    font-size: 1.75rem; /* Larger font size */
+    margin-bottom: 40px;
+    animation: slideInRight 1.5s ease-in-out; /* Animation for text */
+}
+
+.hero-section .btn-primary {
+    background-color: #f1c40f; /* Yellow button */
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 30px; /* Rounded button */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    animation: fadeInUp 2s ease-in-out; /* Animation for button */
+    box-shadow: 0 4px 15px rgba(241, 196, 15, 0.4); /* Button shadow */
+}
+
+.hero-section .btn-primary:hover {
+    background-color: #e67e22; /* Orange on hover */
+    transform: translateY(-5px); /* Lift button on hover */
+    box-shadow: 0 6px 20px rgba(230, 126, 34, 0.5); /* Enhanced shadow on hover */
+}
+
+/* Keyframes for Animations */
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* About Section */
+#about-college {
+    padding: 60px 0;
+}
+
+#about-college h2 {
+    margin-bottom: 20px;
+}
+
+#about-college p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+#about-college .btn-secondary {
+    background-color: #2c3e50;
+    border: none;
+    padding: 10px 30px;
+    font-size: 1rem;
+}
+
+#about-college .btn-secondary:hover {
+    background-color: #1a252f;
+}
+
+/* Why Choose Us Section */
+.bg-light {
+    background-color: #f8f9fa !important;
+    padding: 60px 0;
+}
+
+.bg-light h2 {
+    margin-bottom: 40px;
+}
+
+.bg-light h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.bg-light p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Latest News Section */
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.card .btn-primary {
+    background-color: #3498db;
+    border: none;
+    padding: 8px 20px;
+    font-size: 0.9rem;
+}
+
+.card .btn-primary:hover {
+    background-color: #2980b9;
+}
+
+/* Footer Styles */
+.site-footer {
+    background-color: #2c3e50; /* Dark blue background */
+    color: #fff; /* White text */
+    padding: 40px 0 20px 0; /* Top and bottom padding */
+    font-family: 'Arial', sans-serif;
+}
+
+.footer-top {
+    padding-bottom: 30px;
+    border-bottom: 1px solid #34495e; /* Light border for separation */
+}
+
+.widget_about .logo-footer img {
+    width: 140px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.widget_about p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #bbb; /* Light gray text */
+    margin-bottom: 20px;
+}
+
+.dez-social-icon {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 10px; /* Space between icons */
+}
+
+.dez-social-icon li {
+    display: inline-block;
+}
+
+.dez-social-icon li a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.dez-social-icon li a:hover {
+    transform: translateY(-5px); /* Lift icon on hover */
+}
+
+/* Social Media Icon Colors */
+.dez-social-icon li a.fa-facebook {
+    background-color: #3B5998; /* Facebook blue */
+}
+
+.dez-social-icon li a.fa-twitter {
+    background-color: #55ACEE; /* Twitter blue */
+}
+
+.dez-social-icon li a.fa-google {
+    background-color: #dd4b39; /* Google red */
+}
+
+.dez-social-icon li a.fa-linkedin {
+    background-color: #007bb5; /* LinkedIn blue */
+}
+
+.dez-social-icon li a.fa-youtube {
+    background-color: #bb0000; /* YouTube red */
+}
+
+.dez-social-icon li a.fa-instagram {
+    background-color: #125688; /* Instagram blue */
+}
+
+/* Quick Links Section */
+.widget_services h4 {
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    color: #f1c40f; /* Yellow heading */
+    text-transform: uppercase;
+}
+
+.dez-separator {
+    width: 50px;
+    height: 2px;
+    background-color: #f1c40f; /* Yellow separator */
+    margin-bottom: 15px;
+}
+
+.widget_services ul {
+    list-style: none;
+    padding: 0;
+}
+
+.widget_services ul li {
+    margin-bottom: 10px;
+}
+
+.widget_services ul li a {
+    color: #bbb; /* Light gray text */
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.widget_services ul li a:hover {
+    color: #f1c40f; /* Yellow on hover */
+}
+
+.widget_services ul li img {
+    width: 25px;
+    height: 25px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+/* Contact Information Section */
+.widget_getintuch ul {
+    list-style: none;
+    padding: 0;
+}
+
+.widget_getintuch ul li {
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    color: #bbb; /* Light gray text */
+}
+
+.widget_getintuch ul li i {
+    margin-right: 10px;
+    color: #f1c40f; /* Yellow icon */
+}
+
+.widget_getintuch ul li a {
+    color: #bbb; /* Light gray text */
+    transition: color 0.3s ease;
+}
+
+.widget_getintuch ul li a:hover {
+    color: #f1c40f; /* Yellow on hover */
+}
+
+/* Footer Styles */
+.site-footer {
+    background: linear-gradient(135deg, #1a2a3a, #2c3e50);
+    color: #fff;
+    padding: 70px 0 0;
+    font-size: 15px;
+    line-height: 1.8;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.site-footer a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-top {
+    padding-bottom: 40px;
+}
+
+.footer-about {
+    margin-bottom: 30px;
+}
+
+.footer-about .footer-logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.footer-about .footer-logo img {
+    height: 80px;
+    width: auto;
+    margin-right: 15px;
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease;
+}
+
+.footer-about .footer-logo:hover img {
+    transform: scale(1.05);
+}
+
+.footer-about .footer-logo h3 {
+    color: #fff;
+    font-size: 22px;
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.3;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.footer-about p {
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+/* Social Media Icons - Original Colors with Enhanced Effects */
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.social-links a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover::before {
+    left: 0;
+}
+
+.social-links a.facebook { background: #3b5998; }
+.social-links a.twitter { background: #1da1f2; }
+.social-links a.linkedin { background: #0077b5; }
+.social-links a.youtube { background: #ff0000; }
+.social-links a.instagram { 
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.social-links a i {
+    position: relative;
+    z-index: 1;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Footer Links Section */
+.footer-links {
+    margin-bottom: 30px;
+}
+
+.footer-links h4 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-links h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background: #4e9f3d;
+    transition: width 0.3s ease;
+}
+
+.footer-links h4:hover::after {
+    width: 70px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    padding: 8px 0;
+    position: relative;
+}
+
+.footer-links ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background: #4e9f3d;
+    transition: width 0.3s ease;
+}
+
+.footer-links ul li:hover::before {
+    width: 100%;
+}
+
+.footer-links ul li a {
+    color: rgba(255, 255, 255, 0.85);
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    position: relative;
+    padding-left: 0;
+}
+
+.footer-links ul li a:hover {
+    color: #4e9f3d;
+    padding-left: 10px;
+}
+
+.footer-links ul li a i {
+    margin-right: 10px;
+    font-size: 12px;
+    color: #4e9f3d;
+    transition: transform 0.3s ease;
+}
+
+.footer-links ul li a:hover i {
+    transform: rotate(90deg);
+}
+
+/* Special styling for links with images */
+.footer-links ul li a img {
+    height: 22px;
+    width: auto;
+    margin-left: 10px;
+    vertical-align: middle;
+    filter: brightness(0) invert(1);
+    transition: all 0.3s ease;
+}
+
+.footer-links ul li a:hover img {
+    filter: none;
+    transform: scale(1.1);
+}
+
+/* Contact Section */
+.footer-contact h4 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-contact h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background: #4e9f3d;
+    transition: width 0.3s ease;
+}
+
+.footer-contact h4:hover::after {
+    width: 70px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: flex-start;
+    color: rgba(255, 255, 255, 0.85);
+    transition: all 0.3s ease;
+}
+
+.contact-info p:hover {
+    transform: translateX(5px);
+}
+
+.contact-info p i {
+    margin-right: 15px;
+    font-size: 16px;
+    color: #4e9f3d;
+    line-height: 1.4;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.contact-info p span {
+    flex: 1;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    background: rgba(0, 0, 0, 0.25);
+    padding: 20px 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom .copyright {
+    text-align: center;
+    margin: 0 auto;
+}
+
+.footer-bottom .copyright strong {
+    color: #4e9f3d;
+    font-weight: 600;
+}
+
+/* Back to Top Button */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: #4e9f3d;
+    color: #fff;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    z-index: 99;
+    display: none;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-top:hover {
+    background: #3e7d2d;
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Animation for elements */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.footer-top .row > div {
+    animation: fadeInUp 0.5s ease forwards;
+    opacity: 0;
+}
+
+.footer-top .row > div:nth-child(1) { animation-delay: 0.1s; }
+.footer-top .row > div:nth-child(2) { animation-delay: 0.2s; }
+.footer-top .row > div:nth-child(3) { animation-delay: 0.3s; }
+.footer-top .row > div:nth-child(4) { animation-delay: 0.4s; }
+
+/* Fix for footer images visibility */
+.footer-about .footer-logo img {
+    height: 80px;
+    width: auto;
+    margin-right: 15px;
+    /* Remove the filter that makes images white */
+    filter: none;
+    transition: transform 0.3s ease;
+}
+
+/* For the government/organization logos in links */
+.footer-links ul li a img {
+    height: 22px;
+    width: auto;
+    margin-left: 10px;
+    vertical-align: middle;
+    /* Remove the filter that makes images white */
+    filter: none;
+    transition: all 0.3s ease;
+    /* Add a subtle background for better visibility */
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2px;
+    border-radius: 3px;
+}
+
+/* Hover effect for organization logos */
+.footer-links ul li a:hover img {
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* If you want to keep the college logo white (if it's designed that way) */
+/* Add this specific class to your college logo image */
+.footer-logo .college-logo {
+    filter: brightness(0) invert(1);
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .footer-about .footer-logo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .footer-about .footer-logo img {
+        margin-bottom: 10px;
+        margin-right: 0;
+    }
+    
+    .footer-links ul li a img {
+        height: 18px;
+    }
+    
+    .social-links {
+        justify-content: flex-start;
+    }
+}
+@media (max-width: 768px) {
+    .footer-links, .footer-contact {
+        margin-bottom: 30px;
+    }
+    
+    .footer-about .footer-logo h3 {
+        font-size: 20px;
+    }
+    
+    .footer-links h4, .footer-contact h4 {
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+    
+    .footer-links ul li a {
+        font-size: 14px;
+    }
+    
+    .contact-info p {
+        font-size: 14px;
+    }
+    
+    .footer-bottom .copyright {
+        font-size: 13px;
+    }
+    
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        line-height: 40px;
+        font-size: 16px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+
+/* About Us Hero Section */
+.about-hero-section {
+    background: url('bg.jpg') no-repeat center center/cover;
+    color: #fff;
+    padding: 150px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Dark overlay for better text visibility */
+    z-index: 1;
+}
+
+.about-hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.about-hero-section h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: fadeInDown 1s ease-in-out;
+    color: #FFFFFF;
+
+}
+
+.about-hero-section p {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+/* Keyframes for Animations */
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* About College Section */
+#about-college {
+    padding: 60px 0;
+}
+
+#about-college h2 {
+    margin-bottom: 20px;
+}
+
+#about-college p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+#about-college .btn-secondary {
+    background-color: #2c3e50;
+    border: none;
+    padding: 10px 30px;
+    font-size: 1rem;
+}
+
+#about-college .btn-secondary:hover {
+    background-color: #1a252f;
+}
+
+/* Mission and Vision Section */
+.bg-light {
+    background-color: #f8f9fa !important;
+    padding: 60px 0;
+}
+
+.bg-light h2 {
+    margin-bottom: 40px;
+}
+
+.bg-light h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.bg-light p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Facilities Section */
+.facility-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.facility-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.facility-card i {
+    color: #3498db;
+}
+
+.facility-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+}
+
+.facility-card p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Faculty Section */
+.faculty-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    background-color: #fff; /* White background */
+    position: relative;
+    overflow: hidden;
+    
+}
+
+.faculty-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+    background: linear-gradient(135deg, #3498db, #9b59b6); /* Gradient background on hover */
+}
+
+.faculty-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(52, 152, 219, 0.8), rgba(155, 89, 182, 0.8)); /* Gradient overlay */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+    border-radius: 10px;
+}
+
+.faculty-card:hover::before {
+    opacity: 1; /* Show gradient overlay on hover */
+}
+
+.faculty-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%; /* Circular image */
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    position: relative;
+    z-index: 2;
+    border: 3px solid transparent; /* Transparent border */
+}
+
+.faculty-card:hover img {
+    transform: scale(1.1); /* Slightly enlarge image on hover */
+    border-color: #fff; /* White border on hover */
+}
+
+.faculty-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    color: #2c3e50; /* Dark text color */
+    transition: color 0.3s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.faculty-card:hover h3 {
+    color: #fff; /* Change text color to white on hover */
+}
+
+.faculty-card p {
+    font-size: 0.9rem;
+    color: #666;
+    transition: color 0.3s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.faculty-card:hover p {
+    color: #fff; /* Change text color to white on hover */
+}
+/* Custom CSS for Courses Page */
+.course-section {
+    padding: 80px 0;
+    background-color: #f9f9f9; /* Light background for the section */
+}
+
+.course-section h2 {
+    margin-bottom: 50px;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    position: relative;
+}
+
+.course-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #007bff;
+    margin: 10px auto 0;
+}
+
+.course-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.course-card:hover {
+    transform: translateY(-5px); /* Subtle lift effect */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Slightly stronger shadow */
+}
+
+.course-card img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover img {
+    transform: scale(1.05); /* Subtle zoom effect */
+}
+
+.course-card .card-body {
+    text-align: center;
+    padding: 25px;
+    position: relative;
+    z-index: 1; /* Ensure content is above the overlay */
+}
+
+.course-card .card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.course-card:hover .card-title {
+    color: #007bff; /* Change title color on hover */
+}
+
+.course-card .card-text {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.course-card .btn {
+    margin-top: 15px;
+    background-color: #007bff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.course-card .btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px); /* Subtle lift effect */
+}
+
+.course-icon {
+    font-size: 3rem;
+    color: #007bff;
+    margin-bottom: 15px;
+    transition: color 0.3s ease;
+}
+
+.course-card:hover .course-icon {
+    color: #0056b3; /* Change icon color on hover */
+}
+
+/* Custom CSS for Admissions Page */
+.admission-section {
+    padding: 80px 0;
+    background-color: #f9f9f9; /* Light background for the section */
+}
+
+.admission-section h2 {
+    margin-bottom: 50px;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    position: relative;
+    text-align: center;
+}
+
+.admission-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #007bff;
+    margin: 10px auto 0;
+}
+
+.branch-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.branch-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.branch-card img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+.branch-card:hover img {
+    transform: scale(1.1);
+}
+
+.branch-card .card-body {
+    padding: 25px;
+    text-align: center;
+}
+
+.branch-card .card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.branch-card .card-text {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.branch-card .btn {
+    background-color: #007bff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.branch-card .btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+}
+
+.executive-section {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+}
+
+.executive-section h3 {
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.executive-card {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+/* Hover Effect for Executive Cards with Life Color */
+.executive-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    background-color: #384860; /* Coral color for a lively effect */
+    border-color: #FFD166; /* Yellow border for contrast */
+}
+
+.executive-card:hover h5 {
+    color: #ffffff; /* White text on hover for better contrast */
+}
+
+.executive-card:hover p,
+.executive-card:hover p strong,
+.executive-card:hover ul li {
+    color: #ffffff; /* White text on hover for better contrast */
+}
+
+.executive-card:hover ul li::before {
+    color: #FFD166; /* Yellow bullet points on hover */
+}
+
+.executive-card h5 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.executive-card p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.executive-card p strong {
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.executive-card ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.executive-card ul li {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.executive-card ul li::before {
+    content: "•";
+    color: #007bff;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    transition: color 0.3s ease;
+}
+

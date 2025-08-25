@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Prabhu Kailash Polytechnic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #c89666;
+            --secondary-color: #a67c52;
+            --accent-color: #4a6fa5;
+            --light-color: #f8f9fa;
+            --dark-color: #343a40;
+            --success-color: #28a745;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+        }
+        
+        /* Contact Section Enhancement */
+        .contact-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, rgba(248, 249, 250, 0.9) 0%, rgba(248, 249, 250, 0.95) 100%), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') no-repeat center center;
+            background-size: cover;
+            position: relative;
+        }
+        
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(200, 150, 102, 0.1);
+            z-index: 0;
+        }
+        
+        .contact-section .container {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .contact-section h2 {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 50px;
+            position: relative;
+            text-align: center;
+        }
+        
+        .contact-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+        
+        /* Card Design */
+        .card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            margin-bottom: 30px;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(5px);
+        }
+        
+        .card:hover {
+            transform: translateY(-10px) scale(1.01);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-title {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            position: relative;
+            font-size: 1.5rem;
+        }
+        
+        .card-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 3px;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+        
+        /* Form Styling */
+        .form-group {
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        .form-group label {
+            font-weight: 500;
+            color: #555;
+            margin-bottom: 8px;
+            display: block;
+        }
+        
+        .form-control {
+            height: 50px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 10px 15px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: none;
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .form-control:focus {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 0.2rem rgba(74, 111, 165, 0.15);
+            background-color: white;
+        }
+        
+        textarea.form-control {
+            height: auto;
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Floating Labels */
+        .floating-label-group {
+            position: relative;
+            margin-bottom: 25px;
+        }
+        
+        .floating-label {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            color: #999;
+            transition: all 0.2s ease;
+            pointer-events: none;
+            background: white;
+            padding: 0 5px;
+            border-radius: 4px;
+        }
+        
+        .form-control:focus + .floating-label,
+        .form-control:not(:placeholder-shown) + .floating-label {
+            top: -10px;
+            left: 10px;
+            font-size: 0.8rem;
+            color: var(--accent-color);
+            background: rgba(255, 255, 255, 0.9);
+        }
+        
+        /* Button Styling */
+        .btn-primary {
+            background-color: var(--accent-color);
+            border: none;
+            border-radius: 8px;
+            padding: 12px 30px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(74, 111, 165, 0.3);
+            width: 100%;
+            margin-top: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary:hover {
+            background-color: #3a5a8a;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(74, 111, 165, 0.4);
+        }
+        
+        .btn-primary:active {
+            transform: translateY(1px);
+        }
+        
+        .btn-primary::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 5px;
+            height: 5px;
+            background: rgba(255, 255, 255, 0.5);
+            opacity: 0;
+            border-radius: 100%;
+            transform: scale(1, 1) translate(-50%);
+            transform-origin: 50% 50%;
+        }
+        
+        .btn-primary:focus:not(:active)::after {
+            animation: ripple 1s ease-out;
+        }
+        
+        /* Contact Info Styling */
+        .contact-info-card {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-info-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--accent-color);
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info-card:hover::before {
+            width: 6px;
+            background: var(--primary-color);
+        }
+        
+        .list-unstyled li {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: flex-start;
+            transition: all 0.3s ease;
+        }
+        
+        .list-unstyled li:hover {
+            transform: translateX(5px);
+        }
+        
+        .list-unstyled li:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .list-unstyled i {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            margin-right: 15px;
+            margin-top: 3px;
+            min-width: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .list-unstyled li:hover i {
+            color: var(--primary-color);
+            transform: scale(1.1);
+        }
+        
+        .list-unstyled strong {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .list-unstyled a {
+            color: #555;
+            transition: color 0.3s ease;
+        }
+        
+        .list-unstyled a:hover {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+        
+        /* Social Media Links */
+        .social-media-links {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .social-media-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(74, 111, 165, 0.1);
+            color: var(--accent-color);
+            margin: 0 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .social-media-links a:hover {
+            background: var(--accent-color);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        /* Map Styling - FIXED */
+        .map-container {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+        
+        /* Removed the ::before pseudo-element that was blocking the map */
+        
+        /* Success Message */
+        #successMessage {
+            display: none;
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 9999;
+            max-width: 350px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            border-left: 4px solid var(--success-color);
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 992px) {
+            .contact-section {
+                padding: 60px 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .contact-section h2 {
+                font-size: 1.8rem;
+                margin-bottom: 40px;
+            }
+            
+            .card {
+                margin-bottom: 30px;
+            }
+            
+            .card-title {
+                font-size: 1.3rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .contact-section {
+                padding: 50px 0;
+            }
+            
+            .contact-section h2 {
+                font-size: 1.6rem;
+            }
+            
+            .form-control {
+                height: 45px;
+            }
+            
+            .card-body {
+                padding: 25px !important;
+            }
+        }
+        
+        /* Animations */
+        @keyframes ripple {
+            0% {
+                transform: scale(0, 0);
+                opacity: 1;
+            }
+            20% {
+                transform: scale(25, 25);
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+                transform: scale(40, 40);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Loading Spinner */
+        .spinner-border {
+            display: none;
+            width: 1.5rem;
+            height: 1.5rem;
+            margin-right: 8px;
+            vertical-align: text-bottom;
+            border: 0.25em solid currentColor;
+            border-right-color: transparent;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar (unchanged) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="index.html">
+            <img src="collegeLogo.svg" alt="College Logo" width="50"> Prabhu Kailash Polytechnic
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+                <li class="nav-item active"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Enhanced Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Get In Touch With Us</h2>
+            <div class="row">
+                <!-- Contact Form -->
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="card shadow-lg" data-aos="fade-right">
+                        <div class="card-body p-5">
+                            <h4 class="card-title text-center mb-4">Send Us a Message</h4>
+                            <form id="contactForm" novalidate>
+                                <div class="form-group floating-label-group">
+                                    <input type="text" class="form-control" id="name" placeholder=" " required>
+                                    <label class="floating-label">Your Full Name</label>
+                                    <div class="invalid-feedback">Please enter your name</div>
+                                </div>
+                                <div class="form-group floating-label-group">
+                                    <input type="email" class="form-control" id="email" placeholder=" " required>
+                                    <label class="floating-label">Email Address</label>
+                                    <div class="invalid-feedback">Please enter a valid email</div>
+                                </div>
+                                <div class="form-group floating-label-group">
+                                    <input type="tel" class="form-control" id="phone" placeholder=" " required>
+                                    <label class="floating-label">Phone Number</label>
+                                    <div class="invalid-feedback">Please enter your phone number</div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <select class="form-control" id="subject" required>
+                                        <option value="" disabled selected>Select a subject</option>
+                                        <option value="Admission">Admission Inquiry</option>
+                                        <option value="Course">Course Information</option>
+                                        <option value="Feedback">Feedback/Suggestion</option>
+                                        <option value="Complaint">Complaint</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group floating-label-group">
+                                    <textarea class="form-control" id="message" rows="5" placeholder=" " required></textarea>
+                                    <label class="floating-label">Your Message</label>
+                                    <div class="invalid-feedback">Please enter your message</div>
+                                </div>
+                                <div class="form-group form-check">
+                                    <input type="checkbox" class="form-check-input" id="newsletter" checked>
+                                    <label class="form-check-label" for="newsletter">Subscribe to our newsletter</label>
+                                </div>
+                                <button type="submit" class="btn btn-primary mt-3" id="submitBtn">
+                                    <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
+                                    <i class="fas fa-paper-plane mr-2"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Details and Map -->
+                <div class="col-lg-6">
+                    <div class="card shadow-lg contact-info-card" data-aos="fade-left">
+                        <div class="card-body p-5">
+                            <h4 class="card-title text-center mb-4">Our Contact Information</h4>
+                            <ul class="list-unstyled">
+                                <li>
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div>
+                                        <strong>Address:</strong> 
+                                        <p class="mb-0">Santhua More, Aurangabad (Bihar) - 824101</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <strong>Phone:</strong> 
+                                        <p class="mb-0">+91-6204571457<br>+91-9939338995</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-envelope"></i>
+                                    <div>
+                                        <strong>Email:</strong> 
+                                        <p class="mb-0">
+                                            <a href="mailto:prabhukailashpolytechnic@gmail.com">prabhukailashpolytechnic@gmail.com</a><br>
+                                            <a href="mailto:pkpexamdepartment@gmail.com">pkpexamdepartment@gmail.com</a>
+                                        </p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-clock"></i>
+                                    <div>
+                                        <strong>Office Hours:</strong> 
+                                        <p class="mb-0">Monday - Friday: 9:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <div>
+                                        <strong>Quick Appointment:</strong> 
+                                        <p class="mb-0">
+                                            <a href="#" class="btn btn-sm btn-outline-primary mt-2" data-toggle="modal" data-target="#appointmentModal">Book Now</a>
+                                        </p>
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                            <div class="social-media-links">
+                                <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                            
+                            <hr class="my-4">
+                            
+                            <h5 class="text-center mb-4">Find Us on Google Maps</h5>
+                            <div class="map-container embed-responsive embed-responsive-16by9 rounded-lg overflow-hidden">
+                                <iframe 
+                                    class="embed-responsive-item"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.398025181717!2d84.31667271104716!3d24.77586854854525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398cfc34a09b42a5%3A0x1e0ad07260b68e25!2sPrabhu%20Kailash%20Polytechnic!5e0!3m2!1sen!2sin!4v1621234567890!5m2!1sen!2sin"
+                                    allowfullscreen="" 
+                                    loading="lazy"
+                                    style="border:0;">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Modal -->
+    <div class="modal fade" id="appointmentModal" tabindex="-1" role="dialog" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="appointmentModalLabel">Book an Appointment</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="appointmentForm">
+                        <div class="form-group">
+                            <label for="appointmentName">Your Name</label>
+                            <input type="text" class="form-control" id="appointmentName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="appointmentEmail">Email</label>
+                            <input type="email" class="form-control" id="appointmentEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="appointmentPhone">Phone</label>
+                            <input type="tel" class="form-control" id="appointmentPhone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="appointmentDate">Preferred Date</label>
+                            <input type="date" class="form-control" id="appointmentDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="appointmentTime">Preferred Time</label>
+                            <select class="form-control" id="appointmentTime" required>
+                                <option value="" disabled selected>Select time</option>
+                                <option value="09:00-10:00">09:00 AM - 10:00 AM</option>
+                                <option value="10:00-11:00">10:00 AM - 11:00 AM</option>
+                                <option value="11:00-12:00">11:00 AM - 12:00 PM</option>
+                                <option value="12:00-13:00">12:00 PM - 01:00 PM</option>
+                                <option value="14:00-15:00">02:00 PM - 03:00 PM</option>
+                                <option value="15:00-16:00">03:00 PM - 04:00 PM</option>
+                                <option value="16:00-17:00">04:00 PM - 05:00 PM</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="appointmentPurpose">Purpose</label>
+                            <textarea class="form-control" id="appointmentPurpose" rows="3"></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" id="confirmAppointment">Confirm Appointment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="alert alert-success alert-dismissible fade show" role="alert">
+        <i class="fas fa-check-circle mr-2"></i>
+        <strong>Thank you!</strong> Your message has been sent successfully.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+
+    <!-- Footer (unchanged) -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 footer-about">
+                        <div class="footer-logo mb-4">
+                            <img src="collegeLogo.svg" alt="College Logo" class="img-fluid" style="height: 80px;">
+                            <h3>Prabhu Kailash Polytechnic</h3>
+                        </div>
+                        <p class="mb-4">Committed to providing quality technical education and fostering innovation among students to meet global challenges.</p>
+                        <div class="social-links">
+                            <a href="#" class="facebook" title="Follow us on Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="twitter" title="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="linkedin" title="Connect on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="youtube" title="Watch on YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="instagram" title="Follow on Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+    
+                    <div class="col-lg-2 col-md-6 footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                            <li><a href="admissions.html"><i class="fas fa-chevron-right"></i> Admissions</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+    
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Important Links</h4>
+                        <ul>
+                            <li><a href="https://sbte.bihar.gov.in/" target="_blank"><i class="fas fa-chevron-right"></i> SBTE, Bihar <img src="sbte.png" > </a></li>
+                            <li><a href="https://www.aicte-india.org/" target="_blank"><i class="fas fa-chevron-right"></i> AICTE <img src="aicte.jpeg" ></a></li>
+                            <li><a href="https://nptel.ac.in/" target="_blank"><i class="fas fa-chevron-right"></i> NPTEL <img src="nptel.png" ></a></li>
+                            <li><a href="https://swayam.gov.in/" target="_blank"><i class="fas fa-chevron-right"></i> SWAYAM <img src="swaym.png" ></a></li>
+                            <li><a href="https://sbte.bihar.gov.in/sbteweb/assesets/component/pages/OfficialLetter/officialLetter.html"><i class="fas fa-chevron-right"></i> Notices</a></li>
+                            <li><a href="https://sbte.bihar.gov.in/sbteweb/assesets/component/pages/Syllabus/SbteSyllabus.html"><i class="fas fa-chevron-right"></i> Syllabus</a></li>
+                        </ul>
+                    </div>
+    
+                    <div class="col-lg-3 col-md-6 footer-contact">
+                        <h4>Contact Us</h4>
+                        <div class="contact-info">
+                            <p>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Santhua More, Aurangabad (Bihar) - 824101</span>
+                            </p>
+                            <p>
+                                <i class="fas fa-phone"></i>
+                                <span>+91-6204571457, 9939338995</span>
+                            </p>
+                            <p>
+                                <i class="fas fa-envelope"></i>
+                                <span>prabhukailashpolytechnic@gmail.com</span>
+                            </p>
+                            <p>
+                                <i class="fas fa-envelope"></i>
+                                <span>pkpexamdepartment@gmail.com</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6 copyright">
+                            &copy; Copyright <span id="copyright"></span> <strong>Prabhu Kailash Polytechnic</strong>.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@10"></script>
+    <script>
+        // Automatically update the copyright year
+        document.getElementById("copyright").textContent = new Date().getFullYear();
+        
+        // Form validation
+        (function() {
+            'use strict';
+            window.addEventListener('load', function() {
+                var form = document.getElementById('contactForm');
+                form.addEventListener('submit', function(event) {
+                    if (form.checkValidity() === false) {
+                        event.preventDefault();
+                        event.stopPropagation();
+                    } else {
+                        event.preventDefault();
+                        // Show loading spinner
+                        document.querySelector('#submitBtn .spinner-border').style.display = 'inline-block';
+                        document.querySelector('#submitBtn i').style.display = 'none';
+                        document.querySelector('#submitBtn').disabled = true;
+                        
+                        // Simulate form submission
+                        setTimeout(function() {
+                            // Hide spinner
+                            document.querySelector('#submitBtn .spinner-border').style.display = 'none';
+                            document.querySelector('#submitBtn i').style.display = 'inline-block';
+                            document.querySelector('#submitBtn').disabled = false;
+                            
+                            // Show success message
+                            $('#successMessage').fadeIn();
+                            
+                            // Hide message after 5 seconds
+                            setTimeout(function() {
+                                $('#successMessage').fadeOut();
+                            }, 5000);
+                            
+                            // Reset form
+                            form.reset();
+                            form.classList.remove('was-validated');
+                            
+                            // Show thank you modal
+                            Swal.fire({
+                                icon: 'success',
+                                title: 'Thank You!',
+                                text: 'Your message has been sent successfully. We will contact you soon.',
+                                confirmButtonColor: 'var(--accent-color)'
+                            });
+                        }, 1500);
+                    }
+                    form.classList.add('was-validated');
+                }, false);
+            }, false);
+        })();
+        
+        // Appointment modal handling
+        document.getElementById('confirmAppointment').addEventListener('click', function() {
+            var form = document.getElementById('appointmentForm');
+            if (form.checkValidity()) {
+                $('#appointmentModal').modal('hide');
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Appointment Booked!',
+                    text: 'Your appointment has been scheduled successfully. We look forward to meeting you.',
+                    confirmButtonColor: 'var(--accent-color)'
+                });
+                form.reset();
+            } else {
+                // Manually trigger validation
+                var elements = form.elements;
+                for (var i = 0; i < elements.length; i++) {
+                    if (!elements[i].checkValidity()) {
+                        elements[i].classList.add('is-invalid');
+                    }
+                }
+            }
+        });
+        
+        // Reset validation when modal is closed
+        $('#appointmentModal').on('hidden.bs.modal', function () {
+            var elements = document.getElementById('appointmentForm').elements;
+            for (var i = 0; i < elements.length; i++) {
+                elements[i].classList.remove('is-invalid');
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Initialize floating labels
+        document.querySelectorAll('.floating-label-group input, .floating-label-group textarea').forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentNode.querySelector('.floating-label').classList.add('active');
+            });
+            
+            input.addEventListener('blur', function() {
+                if (this.value === '') {
+                    this.parentNode.querySelector('.floating-label').classList.remove('active');
+                }
+            });
+            
+            // Initialize based on existing content
+            if (input.value !== '') {
+                input.parentNode.querySelector('.floating-label').classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>
